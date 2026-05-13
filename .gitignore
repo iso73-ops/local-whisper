@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj/
+DerivedData/
+
+# Build artifacts (re-bundled by release workflow)
+VoiceToTextMac.app/
+VoiceToTextMac.zip
+VoiceToTextMac-installer.zip
+_installer/
+
+# Runtime
+app.log
+modes.json
+state.json
